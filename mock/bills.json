@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "status": "waiting",
+    "billing_no": "BILL-2023001",
+    "billing_date": "2026-02-01",
+    "due_date": "2026-02-28",
+    "amount": 5000.00,
+    "vat_amount": 350.00,
+    "total_amount": 5350.00,
+    "wth_base": 5000.00,
+    "wth_amount": 150.00,
+    "net_amount": 5200.00,
+    "confirm_date": "-"
+  },
+  {
+    "id": 2,
+    "status": "verified",
+    "billing_no": "BILL-2023002",
+    "billing_date": "2026-01-01",
+    "due_date": "2026-01-31",
+    "amount": 12000.00,
+    "vat_amount": 840.00,
+    "total_amount": 12840.00,
+    "wth_base": 12000.00,
+    "wth_amount": 360.00,
+    "net_amount": 12480.00,
+    "confirm_date": "2026-01-05"
+  },
+  {
+    "id": 3,
+    "status": "cancelled",
+    "billing_no": "BILL-2023003",
+    "billing_date": "2026-01-05",
+    "due_date": "2026-01-31",
+    "amount": 2500.00,
+    "vat_amount": 175.00,
+    "total_amount": 2675.00,
+    "wth_base": 2500.00,
+    "wth_amount": 75.00,
+    "net_amount": 2600.00,
+    "confirm_date": "-"
+  },
+  {
+    "id": 4,
+    "status": "waiting",
+    "billing_no": "BILL-2023004",
+    "billing_date": "2026-01-10",
+    "due_date": "2026-01-31",
+    "amount": 8500.00,
+    "vat_amount": 595.00,
+    "total_amount": 9095.00,
+    "wth_base": 8500.00,
+    "wth_amount": 255.00,
+    "net_amount": 8840.00,
+    "confirm_date": "-"
+  },
+  {
+    "id": 5,
+    "status": "verified",
+    "billing_no": "BILL-2023005",
+    "billing_date": "2026-01-15",
+    "due_date": "2026-01-31",
+    "amount": 45000.00,
+    "vat_amount": 3150.00,
+    "total_amount": 48150.00,
+    "wth_base": 45000.00,
+    "wth_amount": 1350.00,
+    "net_amount": 46800.00,
+    "confirm_date": "2026-01-18"
+  }
+]
